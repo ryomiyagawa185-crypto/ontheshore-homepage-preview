@@ -12,6 +12,12 @@
 - `vercel.json` — プレビュー配信用ヘッダー設定
 - `robots.txt` — プレビューの検索エンジン登録を防止
 
+## 公開プレビュー
+
+- GitHub Pages: https://ryomiyagawa185-crypto.github.io/ontheshore-homepage-preview/
+- 検索エンジン除外: `noindex, nofollow`
+- 現行の `ontheshore.jp` には未反映
+
 ## ローカル表示
 
 ```bash

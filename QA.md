@@ -16,11 +16,15 @@
 - [x] 全画像に代替テキストを設定する
 - [x] プレビューを `noindex, nofollow` とする
 - [x] 現行の本番ドメインを変更しない
+- [x] GitHub Pages公開URLがHTTP 200を返す
+- [x] 公開URLを390px・1440pxの実ブラウザで再検証する
 
 ## 機械証拠
 
 - `evidence/qa-static.json` — 内部17リソース、外部6リンク、画像9点、HTML・CSS・JS検査
 - `evidence/qa-browser.json` — 5画面幅、メニュー操作、JavaScript無効時表示、実ブラウザ例外
+- `evidence/qa-live.json` — 公開HTMLと全資産17参照のHTTP検査
+- `evidence/qa-live-browser.json` — 公開URLの390px・1440px表示と操作検査
 - `evidence/home-desktop.png` — デスクトップ・ファーストビュー
 - `evidence/home-mobile-390.png` — 390px・ファーストビュー
 - `evidence/full-desktop.png` — デスクトップ全長
@@ -30,6 +34,6 @@
 
 ## 判定
 
-**PASS — プレビュー公開可能。**
+**PASS — プレビュー公開・公開後検証まで完了。**
 
 本番ドメインへ切り替える前に、実際の体験料金・キャンペーン条件・LINE予約導線を運営者が最終確認し、プレビュー用の検索除外設定を外す。

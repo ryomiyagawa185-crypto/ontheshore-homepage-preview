@@ -1,0 +1,97 @@
+{
+  "rootStatus": 200,
+  "finalUrl": "https://ryomiyagawa185-crypto.github.io/ontheshore-homepage-preview/",
+  "title": "立川の溶岩ホットヨガ｜オンザショア",
+  "htmlBytes": 15422,
+  "noindexMeta": true,
+  "assetReferences": 17,
+  "assets": [
+    {
+      "ref": "images/logo-round.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "styles.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "ref": "script.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "ref": "images/logo-round.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/studio-main.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/studio-main.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/hot-yoga.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/pilates.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/hotkickbox.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/personal.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/studio-class-2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/studio-class-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/studio-class-2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/studio-class-1.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/studio-main.jpg",
+      "status": 200,
+      "contentType": "image/jpeg"
+    },
+    {
+      "ref": "images/map.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "ref": "images/logo-round.png",
+      "status": 200,
+      "contentType": "image/png"
+    }
+  ],
+  "errors": [],
+  "pagesStatus": null
+}

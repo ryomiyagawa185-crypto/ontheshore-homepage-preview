@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-08-29T17:14:21.138Z",
+  "url": "https://ryomiyagawa185-crypto.github.io/ontheshore-homepage-preview/",
+  "overall": true,
+  "results": [
+    {
+      "viewport": 390,
+      "pass": true,
+      "title": "立川の溶岩ホットヨガ｜オンザショア",
+      "url": "https://ryomiyagawa185-crypto.github.io/ontheshore-homepage-preview/",
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "brokenImages": [],
+      "noindex": "noindex,nofollow",
+      "heroVisible": "1"
+    },
+    {
+      "test": "public-mobile-menu",
+      "pass": true,
+      "open": true,
+      "closed": true
+    },
+    {
+      "viewport": 1440,
+      "pass": true,
+      "title": "立川の溶岩ホットヨガ｜オンザショア",
+      "url": "https://ryomiyagawa185-crypto.github.io/ontheshore-homepage-preview/",
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "brokenImages": [],
+      "noindex": "noindex,nofollow",
+      "heroVisible": "1"
+    }
+  ],
+  "runtimeIssues": []
+}
