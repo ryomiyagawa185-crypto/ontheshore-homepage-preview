@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-08-29T17:07:09.105939+00:00",
+  "overall": true,
+  "html": {
+    "bytes": 15422,
+    "ids": 9,
+    "headings": {
+      "h1": 1,
+      "h2": 7,
+      "h3": 14
+    },
+    "imageElements": 14,
+    "robotsNoindex": true
+  },
+  "internalResources": [
+    {
+      "path": "images/logo-round.png",
+      "status": 200
+    },
+    {
+      "path": "styles.css",
+      "status": 200
+    },
+    {
+      "path": "script.js",
+      "status": 200
+    },
+    {
+      "path": "images/logo-round.png",
+      "status": 200
+    },
+    {
+      "path": "images/studio-main.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/studio-main.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/hot-yoga.png",
+      "status": 200
+    },
+    {
+      "path": "images/pilates.png",
+      "status": 200
+    },
+    {
+      "path": "images/hotkickbox.png",
+      "status": 200
+    },
+    {
+      "path": "images/personal.png",
+      "status": 200
+    },
+    {
+      "path": "images/studio-class-2.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/studio-class-1.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/studio-class-2.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/studio-class-1.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/studio-main.jpg",
+      "status": 200
+    },
+    {
+      "path": "images/map.png",
+      "status": 200
+    },
+    {
+      "path": "images/logo-round.png",
+      "status": 200
+    }
+  ],
+  "externalLinks": [
+    {
+      "url": "https://ontheshore.jp/",
+      "status": 200,
+      "finalUrl": "https://ontheshore.jp/"
+    },
+    {
+      "url": "https://site.locaop.jp/C0aVK?_src=huwtopop",
+      "status": 200,
+      "finalUrl": "https://site.locaop.jp/C0aVK?_src=huwtopop"
+    },
+    {
+      "url": "https://ontheshore.jp/program/",
+      "status": 200,
+      "finalUrl": "https://ontheshore.jp/program/"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%B7%9D%E5%B8%82%E6%9B%99%E7%94%BA2-14-10+%E3%82%A8%E3%83%88%E3%83%AD%E3%83%AF%E3%83%93%E3%83%AB3F",
+      "status": 200,
+      "finalUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%AB%8B%E5%B7%9D%E5%B8%82%E6%9B%99%E7%94%BA2-14-10+%E3%82%A8%E3%83%88%E3%83%AD%E3%83%AF%E3%83%93%E3%83%AB3F"
+    },
+    {
+      "url": "https://ontheshore.jp/price/",
+      "status": 200,
+      "finalUrl": "https://ontheshore.jp/price/"
+    },
+    {
+      "url": "https://ontheshore.jp/reservation/",
+      "status": 200,
+      "finalUrl": "https://ontheshore.jp/reservation/"
+    }
+  ],
+  "decodedImages": [
+    {
+      "path": "images/hot-yoga.png",
+      "width": 333,
+      "height": 300,
+      "format": "PNG"
+    },
+    {
+      "path": "images/hotkickbox.png",
+      "width": 333,
+      "height": 300,
+      "format": "PNG"
+    },
+    {
+      "path": "images/logo-round.png",
+      "width": 100,
+      "height": 100,
+      "format": "PNG"
+    },
+    {
+      "path": "images/map.png",
+      "width": 592,
+      "height": 724,
+      "format": "PNG"
+    },
+    {
+      "path": "images/personal.png",
+      "width": 333,
+      "height": 300,
+      "format": "PNG"
+    },
+    {
+      "path": "images/pilates.png",
+      "width": 333,
+      "height": 300,
+      "format": "PNG"
+    },
+    {
+      "path": "images/studio-class-1.jpg",
+      "width": 800,
+      "height": 600,
+      "format": "JPEG"
+    },
+    {
+      "path": "images/studio-class-2.jpg",
+      "width": 800,
+      "height": 600,
+      "format": "JPEG"
+    },
+    {
+      "path": "images/studio-main.jpg",
+      "width": 800,
+      "height": 600,
+      "format": "JPEG"
+    }
+  ],
+  "javascriptSyntax": "PASS",
+  "cssBraceBalance": "PASS",
+  "sha256": {
+    "index.html": "91699b9beefeaed01abbff92031b41e784cc8f508bfb944d96169617045f49c7",
+    "styles.css": "e5f72263541264e4a3b1219ed14fb7cf3823fe3cd6f60cef93e937403f80af36",
+    "script.js": "e48d5aa82b096267fdb37b6581f38e4b161950ebb8ca434094383f23e7f00031",
+    "vercel.json": "d9ae7bae0e7a08af6d0df13e9d8bdbc1b64cffee39d0fa91f6cfd9504aca85af",
+    "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  "errors": []
+}

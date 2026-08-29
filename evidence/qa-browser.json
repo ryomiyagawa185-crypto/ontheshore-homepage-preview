@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-08-29T17:00:14.349Z",
+  "overall": true,
+  "results": [
+    {
+      "viewport": 375,
+      "pass": true,
+      "innerWidth": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "bodyScrollWidth": 375,
+      "brokenImages": [],
+      "menuDisplay": "grid",
+      "mobileCtaDisplay": "grid",
+      "heroVisible": true,
+      "h1Inside": true,
+      "headerInside": true
+    },
+    {
+      "viewport": 390,
+      "pass": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "brokenImages": [],
+      "menuDisplay": "grid",
+      "mobileCtaDisplay": "grid",
+      "heroVisible": true,
+      "h1Inside": true,
+      "headerInside": true
+    },
+    {
+      "test": "mobile-menu",
+      "pass": true,
+      "open": {
+        "expanded": "true",
+        "navOpen": true,
+        "bodyLocked": true
+      },
+      "closed": {
+        "expanded": "false",
+        "navOpen": false,
+        "bodyLocked": false
+      }
+    },
+    {
+      "viewport": 768,
+      "pass": true,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "brokenImages": [],
+      "menuDisplay": "grid",
+      "mobileCtaDisplay": "none",
+      "heroVisible": true,
+      "h1Inside": true,
+      "headerInside": true
+    },
+    {
+      "viewport": 1024,
+      "pass": true,
+      "innerWidth": 1024,
+      "clientWidth": 1024,
+      "scrollWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "brokenImages": [],
+      "menuDisplay": "none",
+      "mobileCtaDisplay": "none",
+      "heroVisible": true,
+      "h1Inside": true,
+      "headerInside": true
+    },
+    {
+      "viewport": 1440,
+      "pass": true,
+      "innerWidth": 1440,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "brokenImages": [],
+      "menuDisplay": "none",
+      "mobileCtaDisplay": "none",
+      "heroVisible": true,
+      "h1Inside": true,
+      "headerInside": true
+    },
+    {
+      "test": "no-javascript-content",
+      "pass": true,
+      "htmlClass": "",
+      "revealOpacity": "1",
+      "ctaDisplay": "flex",
+      "mainTextLength": 1656
+    }
+  ],
+  "runtimeIssues": []
+}
