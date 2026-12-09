@@ -36,3 +36,16 @@ python3 -m http.server 4173
 2. `vercel.json` の `X-Robots-Tag`
 
 現行サイトの予約・料金・プログラムへのリンクは維持し、トップページだけを段階的に差し替えられる構成です。
+
+## LP（サテライトサイト用）— `lp/`
+
+立川＋ヨガ／ホットヨガ／溶岩ホットヨガ／キックボクササイズ を狙う1ページLP。
+
+- `lp/index.html` — 本文・JSON-LD（HealthClub＋SportsActivityLocation／FAQPage／BreadcrumbList）
+- `lp/lp.css` / `lp/lp.js` — デザインと動き。画像は `../images/` を共用
+- 体験価格は 2027-01-01 0:00 JST を過ぎると JS が ¥3,278 表示へ自動で切り替える（HTML 本文と JSON-LD は手で更新が必要）
+- CTA クリックは `dataLayer` に `lp_cta_click`（`cta_position` 付き）を積む。GTM/GA4 を入れれば計測できる
+- 年間会員・ピラティスのみ会員は載せない
+
+サテライトサイトへ載せるとき：`<meta name="robots">` を外し、公開URLで `<link rel="canonical">` と `og:url` を足す。
+料金・時間・体験条件は 2026-12-09 に ontheshore.jp の トップ／料金／プログラム で確認した値。
